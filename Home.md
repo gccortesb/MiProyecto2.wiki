@@ -1,2 +1,2 @@
 Welcome to the MiProyecto2 wiki!
-[google](http://google.com)
+[google](http://google.com){:target="_blank"}
